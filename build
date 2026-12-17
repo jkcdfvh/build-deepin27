@@ -62,10 +62,6 @@ case $ARCH in
     ARCH_EFI="arm64-efi"
     BOOT_EFI_FILE="bootaa64.efi"
     ;;
-"loongarch64")
-    ARCH_EFI="loongarch64-efi"
-    BOOT_EFI_FILE="bootloongarch64.efi"
-    ;;
 esac
 mkdir -p $STAGING/boot/grub/${ARCH_EFI}
 
