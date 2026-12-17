@@ -4,3 +4,5 @@ deepin-desktop-environment-core
 deepin-desktop-environment-extras
 firefox
 calamares-settings-deepin
+ddm
+treeland
