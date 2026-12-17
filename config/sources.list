@@ -1,1 +1,2 @@
 deb https://community-packages.deepin.com/beige/ crimson main commercial community
+deb https://proposed-packages.deepin.com/beige-testing/ main community commercial
